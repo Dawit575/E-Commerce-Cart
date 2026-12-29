@@ -69,6 +69,7 @@ document.addEventListener('DOMContentLoaded' , () => {
       .map(
         (product) => `
         <div class="product-card">
+          <img src="${product.image}" alt="${product.name}" class="product-img">
           <h3>${product.name}</h3>
           <p class="price">Price: $${product.price.toFixed(2)}</p>
           <button class="add-btn" data-id="${product.id}">Add to cart</button>

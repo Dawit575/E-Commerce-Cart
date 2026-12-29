@@ -319,6 +319,14 @@ button:active {
 /* =========================================
    8. Mobile Responsiveness
    ========================================= */
+   .product-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+  background-color: var(--bg-page);
+}
 @media (max-width: 850px) {
   .store-container {
     grid-template-columns: 1fr;
