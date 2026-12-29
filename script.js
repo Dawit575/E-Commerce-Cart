@@ -83,7 +83,8 @@ document.addEventListener('DOMContentLoaded' , () => {
    totalPrice.textContent = calculateTotal().toFixed(2);
 
    if(cart.length === 0) {
-    cartItems.innerHTML = '<p class="empty-msg">Your cart is empty</p>';
+      cartItems.innerHTML = `<p class="empty-msg">Your cart is empty.</p>`;
+       return;
    }
 
    cartItems.innerHTML = cart.
